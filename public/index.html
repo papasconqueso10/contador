@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>3 Contadores con MariaDB</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1>Contadores MariaDB</h1>
+
+    <p class="descripcion">
+      Selecciona un contador y modifica su valor desde el frontend.
+    </p>
+
+    <section class="contenedor-contadores">
+
+      <div id="contador1" class="contador activo">
+        <h2>Contador A</h2>
+        <div id="valor1" class="valor">0</div>
+      </div>
+
+      <div id="contador2" class="contador">
+        <h2>Contador B</h2>
+        <div id="valor2" class="valor">0</div>
+      </div>
+
+      <div id="contador3" class="contador">
+        <h2>Contador C</h2>
+        <div id="valor3" class="valor">0</div>
+      </div>
+
+    </section>
+
+    <p id="contadorSeleccionadoTexto" class="seleccionado">
+      Contador seleccionado: Contador A
+    </p>
+
+    <section class="botones">
+      <button id="btnSumar">Sumar 1</button>
+      <button id="btnRestar">Restar 1</button>
+      <button id="btnResetear">Resetear</button>
+      <button id="btnAleatorio">Aleatorio 0-100</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
